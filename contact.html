@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | LaxmiCred Finance</title>
+<meta name="description" content="Get in touch with LaxmiCred Finance by phone, WhatsApp or our contact form. We're here to help with your loan queries.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========================= NAVBAR ========================= -->
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="LaxmiCred Finance Logo">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="nav-link">Loans <span class="caret">▾</span></a>
+          <div class="dropdown">
+            <a href="loans/home-loan.html"><span class="dot"></span> Home Loan</a>
+            <a href="loans/lap.html"><span class="dot"></span> Loan Against Property</a>
+            <a href="loans/personal-loan.html"><span class="dot"></span> Personal Loan</a>
+            <a href="loans/business-loan.html"><span class="dot"></span> Business Loan</a>
+            <a href="loans/new-car-loan.html"><span class="dot"></span> New Car Loan</a>
+            <a href="loans/used-car-loan.html"><span class="dot"></span> Used Car Loan</a>
+            <a href="loans/car-refinance.html"><span class="dot"></span> Car Loan Refinance</a>
+            <a href="loans/gold-loan.html"><span class="dot"></span> Gold Loan</a>
+          </div>
+        </li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="index.html#why-choose-us" class="nav-link">Why Choose Us</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ========================= PAGE HERO ========================= -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <h1>Get in Touch</h1>
+    <p>Have a question about a loan product or your application? Reach us by phone, WhatsApp, or the form below.</p>
+    <div class="cta-row">
+      <a href="tel:+919327859295" class="btn btn-primary btn-lg">📞 Call +91 9327859295</a>
+      <a href="https://wa.me/919327859295" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">💬 WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= CONTACT DETAILS + FORM ========================= -->
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+
+      <div>
+        <span class="eyebrow">Contact Form</span>
+        <h2>Send Us a Message</h2>
+
+        <div class="form-success" id="contactSuccess">
+          <span class="ic">✅</span>
+          <span>Thank you! Your message has been received. Our team will get back to you soon.</span>
+        </div>
+
+        <div class="form-card">
+          <form id="contactForm" name="contact-enquiry" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="contact-enquiry">
+            <input type="hidden" name="subject" value="New contact enquiry - LaxmiCred Finance">
+            <p class="bot-field" aria-hidden="true"><label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div class="form-grid">
+              <div class="form-group full">
+                <label for="cName">Full Name <span class="req">*</span></label>
+                <input type="text" id="cName" name="cName" placeholder="Enter your full name" required>
+                <span class="error-msg"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="cMobile">Mobile Number <span class="req">*</span></label>
+                <input type="tel" id="cMobile" name="cMobile" placeholder="10-digit mobile number" required>
+                <span class="error-msg"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="cEmail">Email Address</label>
+                <input type="email" id="cEmail" name="cEmail" placeholder="you@example.com">
+                <span class="error-msg"></span>
+              </div>
+
+              <div class="form-group full">
+                <label for="cSubject">Subject</label>
+                <input type="text" id="cSubject" name="cSubject" placeholder="What is this regarding?">
+                <span class="error-msg"></span>
+              </div>
+
+              <div class="form-group full">
+                <label for="cMessage">Message <span class="req">*</span></label>
+                <textarea id="cMessage" name="cMessage" rows="5" placeholder="Type your message here..." required></textarea>
+                <span class="error-msg"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" style="margin-top:8px;">Send Message</button>
+            <p class="form-note">By submitting, you agree to be contacted by LaxmiCred Finance regarding your enquiry.</p>
+          </form>
+        </div>
+      </div>
+
+      <div>
+        <span class="eyebrow">Reach Us Directly</span>
+        <h2>Contact Details</h2>
+
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="ic">📞</div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 9327859295</p>
+            </div>
+            <a href="tel:+919327859295" class="btn btn-navy btn-sm">Call</a>
+          </div>
+
+          <div class="contact-method">
+            <div class="ic">💬</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>+91 9327859295</p>
+            </div>
+            <a href="https://wa.me/919327859295" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Chat</a>
+          </div>
+
+          <div class="contact-method">
+            <div class="ic">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>divyeshkumbhare112@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="ic">📍</div>
+            <div>
+              <h4>Office Address</h4>
+              <p>Address placeholder, City, State — PIN Code, India</p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="ic">🕒</div>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Monday – Saturday, 10:00 AM – 7:00 PM (placeholder)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-placeholder" style="margin-top:24px;">
+          Map Placeholder<br>(Embed Google Map location here)
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="LaxmiCred Finance">
+        </div>
+        <p class="desc">LaxmiCred Finance provides loan assistance and application support across Home, Business, Personal, Vehicle and Gold Loan categories.</p>
+      </div>
+      <div>
+        <h5>Loan Products</h5>
+        <ul>
+          <li><a href="loans/home-loan.html">Home Loan</a></li>
+          <li><a href="loans/lap.html">Loan Against Property</a></li>
+          <li><a href="loans/personal-loan.html">Personal Loan</a></li>
+          <li><a href="loans/business-loan.html">Business Loan</a></li>
+          <li><a href="loans/new-car-loan.html">New Car Loan</a></li>
+          <li><a href="loans/used-car-loan.html">Used Car Loan</a></li>
+          <li><a href="loans/car-refinance.html">Car Loan Refinance</a></li>
+          <li><a href="loans/gold-loan.html">Gold Loan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#why-choose-us">Why Choose Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="apply.html">Apply Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul class="footer-contact">
+          <li><span class="ic">📞</span> <a href="tel:+919327859295">+91 9327859295</a></li>
+          <li><span class="ic">💬</span> <a href="https://wa.me/919327859295" target="_blank" rel="noopener">WhatsApp Us</a></li>
+          <li><span class="ic">✉️</span> <a href="mailto:divyeshkumbhare112@gmail.com">divyeshkumbhare112@gmail.com</a></li>
+          <li><span class="ic">📍</span> <span>Address placeholder, City, State, India</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-disclaimer">
+      <strong>Disclaimer:</strong> Loan approval, eligibility, interest rates, fees, tenure and other terms are subject to applicable lender policies, applicant eligibility, documentation and applicable conditions. LaxmiCred Finance assists in the loan application process and does not guarantee approval.
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> LaxmiCred Finance. All rights reserved.</span>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919327859295" target="_blank" rel="noopener" class="float-whatsapp" aria-label="Chat on WhatsApp">💬</a>
+
+<script src="js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
